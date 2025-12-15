@@ -9,36 +9,33 @@
 <body>
     <div class="container">
         <div class="left_column">
-            <div class="profile_div"><button class="profile_button">Profile</button></div>
+            <img src="killerQueen.jpg"alt="" class="sidebar-image">
         </div>
         <div class="right_column">
             <div class="header">
-                <div class="search-bar">
-                    <img class="logo" src="icons/magnify.svg" alt="search button">
-                    <input class="searchinput" type="text">
-                </div>
-                <div class="add_bar">
-                    <button id="adder">Add Book</button>
-                </div>
+                <form class="search-bar" id="book-form">
+                    <div class="field">
+                        <p>Title</p>
+                        <input class="searchinput title_input" type="text" required>
+                    </div>
+
+                    <div class="field">
+                        <p>Author</p>
+                        <input class="searchinput author_input" type="text" required>
+                    </div>
+
+                    <div class="field">
+                        <p>Pages</p>
+                        <input class="searchinput pages_input" type="number" required>
+                    </div>
+
+                    <button id="adder" type="submit">Add Book</button>
+                </form>
+
             </div>
             <div class="main_content">
                 <div id="books_container">
-                    <div>
-                        <p>
-                            <strong>Title:</strong>
-                            "urvb"
-                        </p>
-                        <p>
-                            <strong>Author:</strong>
-                            ""
-                        </p>
-                        <p>
-                            <strong>Pages:</strong>
-                            "fkjvnjfn"
-                        </p>
-                        <button style="background-color: red;">Unread</button>
-                    </div>
-
+                  
                 </div>
                 <script src="skeleton.js"></script>
             </div>

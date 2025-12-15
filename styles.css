@@ -1,14 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+p{
+    text-align: center;
+}
+
+.left_column {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
 .container{
     display: grid;
     grid-template-columns: 1fr 5fr;
-    background-color: aqua;
+    background-color: rgb(147, 124, 12);
     min-height: 100vh;
+    gap: 10px;
 }
 
 .left_column{
     display: flex;
     align-items: end;
-    background-color: rgb(214, 55, 55);
 }
 
 .profile_div{
@@ -21,9 +43,9 @@
 }
 
 .header{
-    display: grid;
+    display: flex;
     align-items: center;
-    background-color: blue;
+    background-color: rgb(147, 124, 12);
     justify-content: end;
     grid-template-columns: 3fr 0.5fr;
 
@@ -45,11 +67,21 @@
     padding-left: 15px;
     outline: none;
     background-color: rgb(207, 205, 205);
+    margin: 10px;
 }
 
 .search-bar{
     display: flex;
-    margin:20px 10px 30px;
+    margin:20px  30px;
+    align-items: center;
+    margin-left: 10px;
+    gap: 10px;
+}
+
+.field{
+    display: flex;
+    align-items: center;
+    
 }
 
 #adder{
@@ -59,10 +91,33 @@
     max-width: 120px;
     border-radius: 30px;
     border: none;
-    background-color: yellow;
+    background-color: rgb(47, 6, 47);
+    padding: 8px 20px;
+    color: #ef8e2d;
 }
+
 
 #books_container{
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 40px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    font-size: 1.2rem;
+}
+
+.project{
+    min-height: 300px;
+    background-color: white;
+    border-radius: 10px;
+    border-left: 16px #4a158b solid;
+    box-shadow: 4px 6px 8px rgba(0, 0, 0, 0.25);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.Read{
+    border: none;
+    background-color: rgba(255,255,255,0%);
+    border-radius: 100px;
 }
